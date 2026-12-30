@@ -1,0 +1,43 @@
+{
+  "name": "skyline-intercept",
+  "version": "7.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run tests/unit --maxWorkers=3 --testTimeout=20000",
+    "capture": "vite-node scripts/capture.mjs",
+    "measure": "vite-node scripts/measure.mjs",
+    "showcase": "vite-node scripts/night-capture.mjs",
+    "polar": "vite-node scripts/polar-capture.mjs",
+    "arena": "vite-node scripts/arena-capture.mjs",
+    "caldera": "node scripts/bake-caldera.mjs",
+    "city": "vite-node scripts/bake-city.mjs",
+    "stress": "vitest run tests/stress",
+    "check": "npm run test && npm run build",
+    "offline": "npm run build && node scripts/offline.mjs"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^5.2.5",
+    "@fontsource/barlow": "^5.2.5",
+    "@fontsource/barlow-condensed": "^5.2.5",
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "lucide-react": "^0.545.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^0.1.80",
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.3",
+    "tailwindcss": "^4.1.13",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.5",
+    "vitest": "^3.2.6"
+  }
+}

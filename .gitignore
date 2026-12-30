@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+.sites-runtime/
+*.local
+*.log
+
+Play.html
+Fleet-Strike-Preview.mp4
+Night-Flight.mp4
+Skyline-Intercept-Arena.mp4
+Skyline-Intercept-Polar.mp4

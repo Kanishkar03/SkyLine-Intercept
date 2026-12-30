@@ -1,0 +1,332 @@
+.rift {
+  --map: var(--rift-map);
+}
+.active-operation {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: clamp(15px, 2.4vh, 44px);
+}
+.active-operation .operation {
+  margin: 0;
+}
+.new-operation,
+.replay-button,
+.exit-watch,
+.review-title,
+.gun-choices button,
+.steps span,
+.focus-box div,
+.review-top,
+.review-controls,
+.review-controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+.new-operation,
+.replay-button,
+.review-controls button,
+.exit-watch {
+  background: #051829bf;
+  border: 1px solid #bcd6e366;
+  border-radius: 4px;
+  color: #edf8ff;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+  font: 800 17px/1 var(--type);
+  padding: 11px 15px;
+}
+.new-operation {
+  font-size: 15px;
+  padding: 8px 13px;
+  gap: 7px;
+}
+.new-operation svg,
+.replay-button svg {
+  color: var(--gold);
+}
+.replay-button {
+  width: 100%;
+  margin: 14px 0 6px;
+  min-height: 45px;
+}
+.new-operation:hover,
+.replay-button:hover,
+.exit-watch:hover,
+.gun-choices button:hover,
+.review-controls button:hover {
+  border-color: #fff;
+  background: #193448;
+}
+.ops-modes button {
+  min-height: 60px;
+  padding: 9px 13px;
+}
+.open-zones {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.open-zones > * {
+  min-height: 92px;
+  padding: 9px;
+}
+.strike-plan p {
+  margin: 13px 0 14px;
+  color: #c7dce9;
+  line-height: 1.38;
+  font-size: 16px;
+}
+.strike-plan p b {
+  color: #ffad6d;
+}
+.steps,
+.gun-choices {
+  display: grid;
+  gap: 9px;
+  grid-template-columns: 1fr 1fr;
+}
+.steps span,
+.gun-choices button {
+  justify-content: start;
+  border-radius: 4px;
+  background: #061a28;
+  border: 1px solid var(--border);
+  padding: 11px 14px;
+  font: 700 18px/1.1 var(--type);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.steps b,
+.gun-choices span {
+  font: 500 14px/1.2 var(--mono);
+  color: var(--gold);
+}
+.gun-selector {
+  margin-top: 18px;
+}
+.gun-selector .ops-title {
+  margin-bottom: 9px;
+}
+.gun-selector .description {
+  margin-top: 8px;
+  font-size: 16px;
+}
+.gun-choices {
+  grid-template-columns: repeat(3, 1fr);
+}
+.gun-choices button {
+  justify-content: space-between;
+  padding: 13px 15px;
+}
+.gun-choices span {
+  font-size: 13px;
+  color: #c7dbe5;
+}
+.gun-choices button[aria-pressed='true'] {
+  background: #ff804217;
+  border-color: var(--gold);
+  box-shadow: inset 3px 0 var(--gold);
+}
+.gun-choices button[aria-pressed='true'] span {
+  color: #ffab6f;
+}
+.focus-box.hud-panel {
+  position: absolute;
+  top: calc(var(--gap) + 108px);
+  left: var(--gap);
+  width: clamp(184px, 16vw, 260px);
+  padding: 10px 17px;
+  background: #051627cb;
+}
+.focus-box div {
+  justify-content: space-between;
+  color: #97e9ff;
+}
+.focus-box div b {
+  flex: 1;
+}
+.focus-box.slowed div,
+.breach {
+  color: #6affe6;
+}
+.focus-box i {
+  display: block;
+  height: 4px;
+  margin-top: 6px;
+  background: #43566e;
+}
+.focus-box i b {
+  display: block;
+  background: #69dff5;
+  height: 100%;
+}
+.focus-box span {
+  display: block;
+  color: #d2e5eb;
+  font: 500 12px var(--mono);
+  margin-top: 7px;
+  letter-spacing: 0.14em;
+}
+.fire-group .touch-focus {
+  bottom: 122px;
+  left: -15px;
+  width: 62px;
+  height: 48px;
+  font-size: 12px;
+  border-radius: 14px;
+  color: #8afff0;
+}
+.playback {
+  position: absolute;
+  inset: 0;
+  --pad: clamp(14px, 2.6vw, 46px);
+}
+.exit-watch,
+.review-title {
+  position: absolute;
+  top: var(--pad);
+  height: 45px;
+  right: var(--pad);
+}
+.review-title,
+.review-bar {
+  border-radius: 6px;
+  background: #071a28ed;
+  border: 1px solid #bfd7e24d;
+  box-shadow: 0 8px 25px #0005;
+}
+.review-title {
+  right: auto;
+  left: var(--pad);
+  padding: 0 18px;
+  color: #ff9c5f;
+  font: 800 20px var(--type);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.review-title span {
+  color: white;
+  margin-left: 10px;
+  font-size: 17px;
+}
+.review-bar {
+  position: absolute;
+  bottom: var(--pad);
+  width: min(710px, 94vw);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 16px 19px;
+}
+.review-top {
+  justify-content: space-between;
+  font: 500 14px var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+}
+.review-top span:nth-child(2) {
+  color: #7ee5ff;
+}
+.review-controls input {
+  min-width: 50px;
+  flex: 1;
+  accent-color: #ff863f;
+}
+.review-controls button {
+  padding: 0;
+  height: 41px;
+  width: 50px;
+  font-size: 17px;
+}
+.review-controls button[aria-pressed='true'],
+.review-controls .resume-review {
+  background: var(--gold);
+  color: #061621;
+  border-color: var(--gold);
+}
+@media (max-width: 980px), (max-height: 690px) {
+  .active-operation .operation:after {
+    display: none;
+  }
+  .new-operation {
+    font-size: 14px;
+    padding: 7px 10px;
+  }
+  .focus-box.hud-panel {
+    top: calc(var(--gap) + 95px);
+    width: 166px;
+    padding: 8px 11px;
+  }
+  .focus-box span {
+    display: none;
+  }
+  .gun-choices button {
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 5px;
+  }
+  .steps span {
+    font-size: 16px;
+  }
+}
+@media (max-width: 760px) {
+  .ops-modes button {
+    min-height: 39px;
+    padding: 9px;
+  }
+  .open-zones {
+    grid-template-columns: 1fr 1fr;
+  }
+  .open-zones > * {
+    min-height: 60px;
+  }
+  .gun-choices span {
+    font-size: 11px;
+  }
+  .review-title {
+    padding: 0 10px;
+    font-size: 16px;
+  }
+  .review-bar {
+    padding: 11px;
+  }
+  .review-top {
+    font-size: 12px;
+  }
+  .review-top span:nth-child(2),
+  .review-title span {
+    display: none;
+  }
+  .review-controls {
+    gap: 5px;
+  }
+  .review-controls button {
+    width: 39px;
+    font-size: 15px;
+  }
+  .steps span {
+    padding: 9px;
+    font-size: 15px;
+  }
+  .active-operation {
+    margin-bottom: 1.6vh;
+  }
+  .new-operation {
+    font-size: 13px;
+  }
+  .active-operation .operation {
+    max-width: 47vw;
+    letter-spacing: 0.115em;
+  }
+}
+@media (max-width: 680px), (pointer: coarse), (max-height: 530px) {
+  .focus-box.hud-panel {
+    display: none;
+  }
+}
+@media (max-width: 360px), (max-height: 450px) {
+  .new-operation {
+    display: none;
+  }
+}

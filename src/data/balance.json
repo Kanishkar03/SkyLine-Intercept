@@ -1,0 +1,15 @@
+{
+  "world": { "size": 4000, "margin": 400, "stepHz": 60 },
+  "player": { "hp": 100, "shield": 60, "radius": 19, "cruise": 215, "top": 326, "boostTop": 490, "corner": 206, "turn": 3.55, "drag": 0.0044, "boostTime": 3.6, "recharge": 7 },
+  "cannon": { "speed": 870, "inherit": 0.36, "damage": 16, "interval": 0.078, "heat": 0.052, "cooling": 0.48, "jam": 1.45, "life": 1.15, "assist": 0.155 },
+  "missile": { "ammo": 4, "speed": 565, "turn": 4.2, "damage": 96, "interval": 0.78, "cone": 0.7, "range": 955, "lockTime": 0.32, "life": 4 },
+  "flares": { "cooldown": 6, "duration": 1.1 },
+  "enemies": {
+    "scout": { "hp": 48, "radius": 26, "speed": 224, "turn": 2.31, "shot": 405, "damage": 7, "cooldown": 1.42, "points": 150 },
+    "heavy": { "hp": 160, "radius": 36, "speed": 128, "turn": 1.14, "shot": 340, "damage": 10, "cooldown": 1.85, "points": 350 },
+    "ace": { "hp": 208, "radius": 31, "speed": 267, "turn": 2.82, "shot": 475, "damage": 9, "cooldown": 1.15, "points": 750 }
+  },
+  "hostileMissile": { "interval": 6.8, "speed": 357, "turn": 1.63, "damage": 32, "life": 5.5 },
+  "waves": { "breather": 4, "shieldRepair": 30, "aceEvery": 3, "initialScouts": 2, "scoutCap": 9, "heavyCap": 4, "bonus": 250 },
+  "combo": { "duration": 6, "cap": 8 }
+}
